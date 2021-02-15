@@ -1,4 +1,5 @@
-Script: [ucm-cv-mod-course-naming.js](https://github.com/juancrrn/ucm-cv-mods/blob/for-moodle-3.8/ucm-cv-mod-course-naming.js).
+- Última versión: 0.2.
+- Script: [ucm-cv-mod-course-naming.js](https://github.com/juancrrn/ucm-cv-mods/blob/for-moodle-3.8/ucm-cv-mod-course-naming.js).
 
 ![Demostración del cambio de nombre en la lista de sitios principal](https://raw.githubusercontent.com/juancrrn/ucm-cv-mods/for-moodle-3.8/screenshots/screenshot-course-list-home.jpg)
 
