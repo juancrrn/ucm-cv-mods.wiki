@@ -2,7 +2,7 @@ Script: [ucm-cv-mod-course-naming.js](https://github.com/juancrrn/ucm-cv-mods/bl
 
 ![Demostración del cambio de nombre en la lista de sitios principal](https://raw.githubusercontent.com/juancrrn/ucm-cv-mods/for-moodle-3.8/screenshots/screenshot-course-list-home.jpg)
 
-![Demostración del cambio de nombre en el menú de sitios](https://raw.githubusercontent.com/juancrrn/ucm-cv-mods/for-moodle-3.8/screenshots/screenshot-course-list-drawer.jng)
+![Demostración del cambio de nombre en el menú de sitios](https://raw.githubusercontent.com/juancrrn/ucm-cv-mods/for-moodle-3.8/screenshots/screenshot-course-list-drawer.jpg)
 
 Se ejecuta en varias vistas del sitio (`https://cv4.ucm.es/moodle/*`) y se encarga de _arreglar_ los nombres de los cursos, es decir, sustituirlos en títulos, listas y barras de navegación por otros definidos por el usuario. Además, se incluye la posibilidad de utilizar abreviaturas, cursos y grupos. También permite ocultar sitios u oscurecerlos.
 
