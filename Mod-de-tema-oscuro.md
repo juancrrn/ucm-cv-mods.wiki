@@ -1,4 +1,4 @@
-- Última versión: 0.4.
+- Última versión: 0.5.
 - Script: [ucm-cv-mod-dark-mode.js](https://github.com/juancrrn/ucm-cv-mods/blob/for-moodle-3.8/ucm-cv-mod-dark-mode.js).
 
 ![Demostración del tema oscuro en la lista de sitios principal](https://raw.githubusercontent.com/juancrrn/ucm-cv-mods/for-moodle-3.8/screenshots/screenshot-dark.jpg)
